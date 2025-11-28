@@ -1,0 +1,340 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+.bg-page {
+    background: #f4efff;  /* soft light purple */
+}
+
+/* Body text */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header + Nav */
+header {
+    background: #6725ff;
+    color: #fff;
+    padding: 12px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Header layout: logo left, buttons right */
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Nav buttons top-right */
+.nav-right {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    background: #4b5563;
+    color: #e5e7eb;
+    transition: background 0.15s ease, transform 0.1s ease, color 0.15s ease;
+}
+
+.nav-btn:hover {
+    background: #6b7280;
+    transform: translateY(-1px);
+}
+
+.nav-btn.active {
+    background: #fbbf24;
+    color: #111827;
+    font-weight: bold;
+}
+
+/* Main content */
+main {
+    padding: 20px 0 40px;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    padding: 20px 18px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+    margin-top: 20px;
+}
+
+/* Dashboard style */
+.dashboard-card h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 16px;
+    color: #4b5563;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.dash-item {
+    padding: 12px;
+    border-radius: 8px;
+    background: #ebe3ff;  /* light lavender block */
+}
+
+/* Buttons inside page */
+.button-group {
+    margin-top: 10px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    margin-right: 8px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.1s ease, opacity 0.1s ease;
+}
+
+.btn.primary {
+    background: #8b5cf6;
+    color: #fff;
+}
+
+.btn.secondary {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Highlight text */
+.highlight {
+    color: #8b5cf6;
+}
+
+/* Resume specific */
+.resume-colored {
+    border-top: 4px solid #8b5cf6; /* medium purple */
+    background: #faf7ff;           /* very soft purple */
+}
+
+.resume-header h2 {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.resume-header p {
+    margin-bottom: 4px;
+}
+
+.contact {
+    font-size: 0.9rem;
+    color: #374151;
+}
+
+.resume-section {
+    margin-top: 16px;
+}
+
+.resume-section h3 {
+    margin-bottom: 6px;
+    font-size: 1.1rem;
+    color: #111827;
+}
+
+/* Simple lists */
+.simple-list {
+    list-style-type: disc;
+    padding-left: 18px;
+}
+
+.simple-list li {
+    margin-bottom: 6px;
+}
+
+/* Tag style list */
+.tag-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag-list li {
+    background: #e5e7eb;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
+
+/* Education table */
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.edu-table th,
+.edu-table td {
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+}
+
+.edu-table thead {
+    background: #ddd6fe;
+}
+
+.edu-table tbody tr:nth-child(even) {
+    background: #f3e8ff;
+}
+
+/* Biodata card color */
+.biodata-colored {
+    background: #fdfaff;
+    border-left: 4px solid #7c3aed; /* royal purple shade */
+}
+
+/* Biodata table */
+.biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+.biodata-table th,
+.biodata-table td {
+    padding: 8px 10px;
+    border: 1px solid #e5e7eb;
+    vertical-align: top;
+}
+
+.biodata-table th {
+    width: 30%;
+    background: #f9fafb;
+    text-align: left;
+}
+
+/* Contact box with background */
+.contact-box {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #e0f2fe;
+}
+
+.contact-box h3 {
+    margin-bottom: 6px;
+}
+
+/* Footer area in resume/biodata */
+.resume-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.signature-block {
+    text-align: right;
+}
+
+.signature-line {
+    margin-top: 20px;
+    border-top: 1px solid #9ca3af;
+    padding-top: 2px;
+    font-size: 0.95rem;
+}
+
+.footer-colored {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0 14px;
+    font-size: 0.9rem;
+    background: #5b21b6; /* deep purple */
+    color: #f3e8ff;
+    margin-top: 10px;
+}
+
+.footer-colored p {
+    margin: 0;
+}
+
+.footer-email {
+    background: #8b5cf6;
+    color: #ffffff;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .nav-right {
+        margin-top: 6px;
+    }
+
+    .resume-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .signature-block {
+        text-align: left;
+    }
+}
+.footer-email-link {
+    color: #ffffff;
+ 
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-email-link:hover {
+ 
+    color: #fff;
+}
+
